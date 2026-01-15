@@ -1,5 +1,5 @@
 # amazon-sql-data-analysis
-End-to-end SQL data analysis project on Amazon-style e-commerce data, solving real business problems using joins, CTEs, window functions, and advanced SQL techniques.
+Worked on multi-CSV Amazon e-commerce datasets combining products, orders, payments, and customers to perform SQL-based business analytics data, solving real business problems using joins, CTEs, window functions, and advanced SQL techniques.
 # Amazon E-commerce SQL Data Analysis 📊
 
 ## 📌 Project Overview
